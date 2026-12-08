@@ -3,11 +3,6 @@ workflows:
     name: Aridman's Happy Place - unsigned iOS IPA (Flutter)
     instance_type: mac_mini_m2
     environment:
-      ios_signing:
-        provisioning_profiles:
-          - Aridaman ale app da certificate 
-        certificates:
-          - Aridaman app da certificate
       flutter: stable
       xcode: latest
       cocoapods: default
